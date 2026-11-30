@@ -1,3 +1,270 @@
+/* FONT, just another hand */
+
+.just-another-hand-regular {
+  font-family: "Just Another Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* FONT, Martel */
+
+.martel-extralight {
+  font-family: "Martel", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.martel-light {
+  font-family: "Martel", serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.martel-regular {
+  font-family: "Martel", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.martel-semibold {
+  font-family: "Martel", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.martel-bold {
+  font-family: "Martel", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.martel-extrabold {
+  font-family: "Martel", serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.martel-black {
+  font-family: "Martel", serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+/* BODY */
+
 body {
+    background-color: #F2E2C4;  
+}
+h1 {
+    font-family: "Just Another Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 350px;
+}
+h2 {
+    font-family: "Just Another Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 200px;
+}
+h3 {
+    font-family: "Just Another Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 70px;
+}
+h4 {
+    font-family: "Just Another Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 48px;
+}
+h5 {
+    font-family: "Just Another Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 36px;
+}
+p {
+    font-family: "Martel", serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 28px;
+}
+
+/* HEADER */
+
+header {
+    color: #734230;
+    font-family: "Just Another Hand", cursive;
+}
+header h4 {
     
+}
+header p {
+    font-family: "Just Another Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+}
+
+/* HERO */
+
+.hero {
+    font-family: "Just Another Hand", cursive;
+}
+.hero h1 {
+    
+}
+.hero h5 {
+    
+}
+
+/* OM MEG SEKSJON, INTRODUKSJON */
+
+.Introduksjon {
+    background-color: #F28157; 
+}
+.Introduksjon h2 {
+    color: #F2E2C4;
+}
+.Introduksjon p {
+    font-family: "Martel", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+}
+
+/* INNHOLD SEKSJON */
+
+.Innhold {
+    font-family: "Just Another Hand", cursive;
+    background-color: #F2E2C4;
+    background-color: #734230;
+}
+.Innhold h2 {
+    color: #F2E2C4;
+}
+.Innhold h3 {
+    color: #734230;
+}
+
+/* FERDIGHETER SEKSJON */
+
+.Ferdigheter {
+    background-color: #734230;
+}
+.Ferdigheter h2 {
+    color: #F2E2C4;
+}
+.Ferdigheter h3 {
+    color: #F2E2C4;
+}
+
+/* PROSJEKTER SEKSJON */
+
+.Prosjekter {
+    background-color: #F28157;
+}
+.Prosjekter h2 {
+    color: #F2E2C4;
+}
+.Prosjekter h3 {
+    color: #F2E2C4;
+}
+.Prosjekter h4 {
+    color: #734230;
+}
+
+/* KOMPETANSE SEKSJON */
+
+.Kompetanse {
+    background-color: #033859;
+}
+.Kompetanse h2 {
+    color: #F28157;
+}
+.Kompetanse p {
+    font-size: 22px;
+    color: #033859;
+}
+
+/* ARBEIDSERFARING SEKSJON */
+
+.Arbeidserfaring {
+    background-color: #F2E2C4;
+}
+.Arbeidserfaring h2 {
+    color: #F28157;
+}
+.Arbeidserfaring p {
+    color: #033859;
+}
+
+/* PROSJEKT 1 */
+
+.Prosjekt-1 {
+    background-color: #F28157;
+}
+.Prosjekt-1 h2 {
+    color: #F2E2C4;
+}
+.Prosjekt-1 h5 {
+    font-family: "Martel", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+}
+.Prosjekt-1 p {
+    color: #ffffff;
+}
+
+/* PROSJEKT 2 */
+
+.Prosjekt-2 {
+    background-color: #033859;
+}
+.Prosjekt-2 h2 {
+    color: #F2E2C4;
+}
+.Prosjekt-2 h5 {
+    font-family: "Martel", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+}
+.Prosjekt-2 p {
+    color: #ffffff;
+}
+
+/* PROSJEKT 3 */
+
+.Prosjekt-3 {
+    background-color: #734230;
+}
+.Prosjekt-3 h2 {
+    color: #F2E2C4;
+}
+.Prosjekt-3 h5 {
+    font-family: "Martel", serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #ffffff;
+}
+.Prosjekt-3 p {
+    color: #ffffff;
+}
+
+/* KONTAKT/FOOTER */
+
+footer {
+
+}
+footer h2 {
+    color: #F28157;
+}
+
+footer p {
+    font-size: 36px;
+    color: #ffffff;
 }
