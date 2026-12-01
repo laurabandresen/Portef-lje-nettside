@@ -128,6 +128,13 @@ header {
     align-items: center;
     padding: 20px 40px;
 }
+
+header a {
+    font-size: 20px;
+    font-style: none;
+    color: #734230;
+    text-decoration: none;
+}
 .navigasjon {
     display: flex;
     gap: 30px;
@@ -141,16 +148,138 @@ header {
     width: 30px;
 }
 
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 100px;
+    }
+}
+
 /* HERO */
 
 .hero {
     font-family: "Just Another Hand", cursive;
+    position: relative;
+    text-align: center;
+    min-height: 675px;
 }
+
 .hero h1 {
+    font-size: 250px;
+    text-align: center;
+    color: #F28157;
+}
+
+.hero .Kreativ {
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.hero .Portefølje {
+    position: absolute;
+    bottom: 32%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.hero p {
+    font-family: "Just Another Hand", cursive;
+    color: #ffffff;
+    position: absolute;
+    bottom: 18%;
+    left: 19%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 2;
     
 }
-.hero h5 {
-    
+
+.hero img {
+    position: absolute;
+    width: 50px;
+}
+
+.kirsebær {
+    top: 5%;
+    left: 10%;
+    transform: rotate(20deg);
+}
+
+.hjerte {
+    top: 20%;
+    right: 10%;
+    transform: rotate(-20deg);
+}
+
+.hundepote {
+    bottom: 15%;
+    left: 10%;
+    transform: rotate(20deg);
+}
+
+.strand {
+    bottom: 30%;
+    left: 40%;
+    transform: rotate(20deg);
+}
+
+.rose {
+    bottom: 10%;
+    right: 15%;
+    transform: rotate(-20deg);
+}
+
+.stjerne-icon {
+    top: 3%;
+    right: 15%;
+    transform: rotate(-20deg);
+}
+
+.youtube {
+    bottom: 40%;
+    left: 10%;
+}
+
+.stjerne-container {
+    position: absolute;
+    top: 5%;
+    left: 12%;
+    width: 200px;
+}
+
+.stjerne-container p {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: "Just Another Hand", cursive;
+    color: #ffffff;
+    line-height: 0.9;
+    text-align: center;
+    margin: 0;
+    z-index: 2;
+}
+
+.hero .stjerne-brun-stor {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .hero img {
+        width: 40px;
+    }
+    .stjerne-container {
+        width: 100px;
+        top: 10%;
+        left: 5%;
+    }
+    .stjerne-container p {
+        font-size: 16px;
+    }
 }
 
 /* OM MEG SEKSJON, INTRODUKSJON */
