@@ -2,14 +2,14 @@
 <html lang="nb">
 <head>
     <meta charset="UTF-8">
-    <meta name="veiwport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portefølje</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script-js" defer></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Martel:wght@200;300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Just+Another+Hand&family=Martel:wght@200;300;400;600;700;800;900&display=swap" rel="stylesheet">
 
 <title>Portfolio Website</title>
 </head>
@@ -17,31 +17,37 @@
 <body>
 
     <header>
-        <nav></nav>
-        <p>LBA</p>
-        <H4>OM MEG</H4>
-        <H4>PROSJEKTER</H4>
-        <H4>FERDIGHETER</H4>
-        <H4>CV</H4>
-        <H4>KONTAKT</H4>
-        <img src="../portfolio-website/assets/Icons/Tiktok brun.svg">
-        <img src="../portfolio-website/assets/Icons/Instagram brun.svg">
-        <img src="../portfolio-website/assets/Icons/Linked in brun.png">
+        <a href="#" class="logo">LBA</a>
+        
+        <nav class="navigasjon">
+            <a href="#om-meg">OM MEG</a>
+            <a href="#prosjekter">PROSJEKTER</a>
+            <a href="#ferdigheter">FERDIGHETER</a>
+            <a href="#CV">CV</a>
+            <a href="#kontakt">KONTAKT</a>
+        </nav>
+
+        <div class="sosiale-medier">
+            <img src="assets/Icons/Tiktok brun.svg" alt="TikTok">
+            <img src="assets/Icons/Instagram brun.svg" alt="Instagram">
+            <img src="assets/Icons/Linked in brun.png" alt="LinkedIn"> 
+        </div>
+    
     </header>
 
     <main>
-        <hero>
+        <section class="hero">
             <h1>Kreativ Portefølje</h1>
             <p>Av Laura Bakke</p>
-            <img src="../portfolio-website/assets/Icons/Cherry-2.svg">
-            <img src="../portfolio-website/assets/Icons/Heart-2.svg">
-            <img src="../portfolio-website/assets/Icons/Hundepote.svg">
-            <img src="../portfolio-website/assets/Icons/Icon-2.svg">
-            <img src="../portfolio-website/assets/Icons/Rose-2.svg">
-            <img src="../portfolio-website/assets/Icons/Star-2.svg">
-            <img src="../portfolio-website/assets/Icons/Youtube-2.svg">
-            <img src="../portfolio-website/assets/illustrations/Stjerne brun stor.svg">
-        </hero>
+            <img src="assets/Icons/Cherry-2.svg" alt="">
+            <img src="assets/Icons/Heart-2.svg" alt="">
+            <img src="assets/Icons/Hundepote.svg" alt="">
+            <img src="assets/Icons/Icon-2.svg" alt="">
+            <img src="assets/Icons/Rose-2.svg" alt="">
+            <img src="assets/Icons/Star-2.svg" alt="">
+            <img src="assets/Icons/Youtube-2.svg" alt="">
+            <img src="assets/illustrations/Stjerne brun stor.svg" alt="">
+        </section>
 
         <section class="Introduksjon">
             <img src="">
@@ -94,24 +100,35 @@
             <p></p>
         </section>
 
-        <section class="Prosjekter">
+        <section class="Prosjekter" id="prosjekter">
             <h2>Prosjekter</h2>
-            <img src="">
             
-            <img src="">
-            <h3>Introduksjon</h3>
-            <h4>Se prosjekt</h4>
-            <img src="">
+            <div class="project-container">
+            
+                <img src="" alt="">
+            
+                <article class="prosjekt-kort"></article>
+                    <img src="" alt="">
+                    <h3>Introduksjon</h3>
+                    <a href="#prosjekt-1">Se prosjekt</a>
+                    <img src="" alt="">
+                </article>
 
-            <img src="">
-            <h3>Introduksjon</h3>
-            <h4>Se prosjekt</h4>
-            <img src="">
+                <article class="prosjekt-kort"></article>
+                    <img src="" alt="">
+                    <h3>Introduksjon</h3>
+                    <a href="#prosjekt-1">Se prosjekt</a>
+                    <img src="" alt="">
+                </article>
 
-            <img src="">
-            <h3>Introduksjon</h3>
-            <h4>Se prosjekt</h4>
-            <img src="">
+                <article class="prosjekt-kort"></article>
+                    <img src="" alt="">
+                    <h3>Introduksjon</h3>
+                    <a href="#prosjekt-1">Se prosjekt</a>
+                    <img src="" alt="">
+                </article>
+
+            </div>
         </section>
 
         <section class="Kompetanse">
@@ -242,7 +259,7 @@
             name="Melding"
             placeholder="Melding"
             required
-            >
+            ></textarea>
 
             <img src="">
             <button type="submit">Send</button>

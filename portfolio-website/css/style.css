@@ -123,15 +123,22 @@ p {
 header {
     color: #734230;
     font-family: "Just Another Hand", cursive;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
 }
-header h4 {
-    
+.navigasjon {
+    display: flex;
+    gap: 30px;
 }
-header p {
-    font-family: "Just Another Hand", cursive;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 60px;
+.sosiale-medier {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.sosiale-medier img {
+    width: 30px;
 }
 
 /* HERO */
