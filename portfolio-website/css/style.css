@@ -1,3 +1,13 @@
+/* BASICS, farger og font
+    beige: #F2E2C4
+    oransje: #F28157
+    brun: #734230
+    blå: #033859
+    hvit: #FFFFFF
+    Font - overskrifter: Just another hand, cursive
+    Font - brødtekst: Martel, serif*/
+    
+
 /* FONT, just another hand */
 
 .just-another-hand-regular {
@@ -50,11 +60,27 @@
   font-style: normal;
 }
 
+* {
+    box-sizing: border-box;
+}
+
+
 /* BODY */
 
 body {
+    margin: 0;
     background-color: #F2E2C4;  
 }
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3, h4, h5, p {
+    margin: 0;
+}
+
 h1 {
     font-family: "Just Another Hand", cursive;
     font-weight: 400;
@@ -174,6 +200,11 @@ header p {
 }
 .Prosjekter h4 {
     color: #734230;
+}
+.project.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
 }
 
 /* KOMPETANSE SEKSJON */
