@@ -475,7 +475,7 @@ header a {
 }
 
 
-/* INNHOLD SEKSJON */
+/* INNHOLD SEKSJON 
 
 .Innhold {
     font-family: "Just Another Hand", cursive;
@@ -491,7 +491,7 @@ header a {
 }
 .Innhold h3 {
     color: #734230;
-}
+}*/
 
 
 /* FERDIGHETER SEKSJON */
@@ -553,7 +553,7 @@ header a {
 
 /* PROSJEKTER SEKSJON */
 
-.Prosjekter {
+/*.Prosjekter {
     background-color: #F28157;
 }
 .Prosjekter h2 {
@@ -569,7 +569,7 @@ header a {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
-}
+}*/
 
 /* KOMPETANSE SEKSJON */
 
@@ -668,10 +668,12 @@ header a {
 /* PROSJEKT 1 */
 
 .Prosjekt-1 {
-    background-color: #F28157;
+    background-color: #734230;
 }
 .Prosjekt-1 h2 {
     color: #F2E2C4;
+    margin-top: 50px;
+    line-height: 170px;
 }
 .Prosjekt-1 h5 {
     font-family: "Martel", serif;
@@ -681,6 +683,48 @@ header a {
 }
 .Prosjekt-1 p {
     color: #ffffff;
+    padding: 50px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.prosjekt-1-overskrift {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.prosjekt-1-overskrift p {
+    background-color: #F28157;
+    border-radius: 20px;
+    padding: 10px 30px;
+    margin-top: 50px;
+
+}
+
+.prosjektbeskrivelse-1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+
+.introduksjons-bilde {
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    margin: 20px;
+    justify-content: center;
+    border: #F2E2C4 solid 10px;
+    border-radius: 20px;
+}
+
+.prosjektbeskrivelse-1 p {
+    max-width: 600px;
+    height: auto;
+    text-align: left;
 }
 
 /* PROSJEKT 2 */
@@ -699,15 +743,20 @@ header a {
 }
 .Prosjekt-2 p {
     color: #ffffff;
+    padding: 50px;
+    font-size: 16px;
+    text-align: center;
 }
 
 /* PROSJEKT 3 */
 
 .Prosjekt-3 {
-    background-color: #734230;
+    background-color: #F28157;
 }
 .Prosjekt-3 h2 {
     color: #F2E2C4;
+    margin-top: 50px;
+    line-height: 170px;
 }
 .Prosjekt-3 h5 {
     font-family: "Martel", serif;
@@ -717,6 +766,47 @@ header a {
 }
 .Prosjekt-3 p {
     color: #ffffff;
+    padding: 50px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.prosjekt-3-overskrift {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.prosjekt-3-overskrift p {
+    background-color: #734230;
+    border-radius: 20px;
+    padding: 10px 30px;
+    margin-top: 50px;
+
+}
+
+.prosjektbeskrivelse-3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+.personlig-brukermanual {
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    margin: 20px;
+    justify-content: center;
+    border: #F2E2C4 solid 10px;
+    border-radius: 20px;
+}
+
+.prosjektbeskrivelse-3 p {
+    max-width: 600px;
+    height: auto;
+    text-align: left;
 }
 
 /* KONTAKT/FOOTER */
