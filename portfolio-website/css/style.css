@@ -578,10 +578,30 @@ header a {
 }
 .Kompetanse h2 {
     color: #F28157;
+    margin-left: 50px;
 }
 .Kompetanse p {
     font-size: 22px;
     color: #033859;
+}
+.kompetanse-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Kompetanse-produktkort {
+    border: #033859 solid 1px;
+    border-radius: 20px;
+    background-color: #F2E2C4;
+    padding: 20px;
+    width: 300px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-sizing: border-box;
+    margin: 50px;
 }
 
 /* ARBEIDSERFARING SEKSJON */
@@ -589,11 +609,60 @@ header a {
 .Arbeidserfaring {
     background-color: #F2E2C4;
 }
+
 .Arbeidserfaring h2 {
     color: #F28157;
+    margin-left: 50px;
+    margin-top: 50px;
 }
-.Arbeidserfaring p {
+
+.arbeidserfaring-produktkort-1 p, .arbeidserfaring-produktkort-2 p, .arbeidserfaring-produktkort-3 p, .arbeidserfaring-produktkort-4 p {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.arbeidserfaring-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+    padding: 50px;
+}
+
+.arbeidserfaring-produktkort-1, .arbeidserfaring-produktkort-2, .arbeidserfaring-produktkort-3, .arbeidserfaring-produktkort-4 {
+    border: #ffffff solid 1px;
+    border-radius: 20px;
+    background-color: #033859;
+    padding: 40px;
+    width: 400px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    box-sizing: border-box;
+    border: #F28157 5px double;
+    justify-content: center;
+}
+
+.arbeidserfaring-produktkort-1, .arbeidserfaring-produktkort-2 p {
+    justify-content: center;
+}
+
+.posten-1, .posten-2, .posten-3, .posten-4 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1050px;
+}
+
+.arbeidsbeskrivelse {
     color: #033859;
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.6;
 }
 
 /* PROSJEKT 1 */
