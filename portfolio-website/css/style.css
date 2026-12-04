@@ -66,6 +66,9 @@
 
 
 /* BODY */
+html {
+    scroll-behavior: smooth;
+}
 
 body {
     margin: 0;
@@ -127,84 +130,89 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
+    position: relative;
 }
 .hamburger {
     display: none;
 }
 
-header a {
-    font-size: 20px;
-    font-style: none;
+header p {
+    font-size: 32px;
     color: #734230;
-    text-decoration: none;
+    margin: 0;
 }
 .navigasjon {
     display: flex;
-    gap: 30px;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
 }
+.navigasjon a {
+    font-size: 28px;
+    color: #734230;
+    text-decoration: none;
+}
+
 .sosiale-medier {
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 15px;
 }
 .sosiale-medier img {
+    display: block;
     width: 30px;
 }
 
 /* NETTBRETT */
 @media (max-width: 1040px) {
     header {
-        position: relative;
-        justify-content: space-evenly;
+        padding: 20px;
+        gap: 15px;
     }
-    header a {
-        display: none;
-    }
-
-    .hamburger {
-        display: block;
-        position: absolute;
-        width: 35px;
-        left: 5%;
-        top: 50%;
+    
+    header p {
+        font-size: 28px;
     }
 
+    .navigasjon {
+        gap: 40px;
+    }
+    .navigasjon a {
+        font-size: 22px;
+    }
     .sosiale-medier {
-        position: absolute;
-        right: 5%;
-        top: 50%;
+        gap: 10px;
     }
+    .sosiale-medier img{
+        width: 25px;
+    }
+
 }
 
 /* MOBIL */
 @media (max-width: 430px) {
     header {
-        position: relative;
+        padding: 15px 20px;
+        gap: 10px;
     }
     .hamburger {
         display: block;
-        position: absolute;
         width: 40px;
-        left: 8%;
+        cursor: pointer;
     }
 
-    header a {
-        font-size: 16px;
-        position: absolute;
-        left: 48%;
-        top: 40%;
+    header p {
         display: none;
     }
     .navigasjon {
         display: none;
-        gap: 5px;
-        align-items: center;
     }
     .sosiale-medier {
-        position: absolute;
-        width: 50px;
         gap: 8px;
-        right: 20%;
+    }
+    .sosiale-medier img {
+        width: 32px;
     }
 }
 
