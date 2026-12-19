@@ -90,30 +90,35 @@ h1 {
     font-style: normal;
     font-size: 350px;
 }
+
 h2 {
     font-family: "Just Another Hand", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 150px;
 }
+
 h3 {
     font-family: "Just Another Hand", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 70px;
 }
+
 h4 {
     font-family: "Just Another Hand", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 48px;
 }
+
 h5 {
     font-family: "Just Another Hand", cursive;
     font-weight: 400;
     font-style: normal;
     font-size: 36px;
 }
+
 p {
     font-family: "Martel", serif;
     font-weight: 400;
@@ -132,9 +137,11 @@ header {
     padding: 20px 40px;
     position: relative;
 }
+
 .hamburger {
     display: none;
 }
+
 .hamburger-container {
     display: none;
 }
@@ -144,12 +151,14 @@ header p {
     color: #734230;
     margin: 0;
 }
+
 .navigasjon {
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 50px;
 }
+
 .navigasjon a {
     font-size: 28px;
     color: #734230;
@@ -162,10 +171,12 @@ header p {
     align-items: center;
     gap: 15px;
 }
+
 .sosiale-medier img {
     display: block;
     width: 30px;
 }
+
 
 /* NETTBRETT */
 @media (max-width: 1040px) {
@@ -181,16 +192,18 @@ header p {
     .navigasjon {
         gap: 40px;
     }
+
     .navigasjon a {
         font-size: 22px;
     }
+
     .sosiale-medier {
         gap: 10px;
     }
+
     .sosiale-medier img{
         width: 25px;
     }
-
 }
 
 /* MOBIL */
@@ -199,14 +212,17 @@ header p {
         padding: 15px 20px;
         gap: 10px;
     }
+
     .hamburger {
         display: block;
         width: 40px;
         cursor: pointer;
     }
+
     .hamburger-container{
         display: none;
     }
+
     .hamburger-container.show {
         display: block;
         background-color: #734230;
@@ -221,6 +237,7 @@ header p {
         box-sizing: border-box;
         overflow-y: auto;
     }
+
     .hamburger-header {
         display: flex;
         flex-direction: row;
@@ -229,6 +246,7 @@ header p {
         padding-bottom: 40px;
 
     }
+
     .lukke-meny {
         font-family: "Just Another Hand", cursive;
         font-size: 36px;
@@ -237,11 +255,13 @@ header p {
         padding: 0;
         margin: 0;
     }
+
     .sosiale-medier-hamburger {
         display: flex;
         flex-direction: row;
         gap: 8px;
     }
+
     .sosiale-medier-hamburger img {
         width: 32px;
     }
@@ -252,6 +272,7 @@ header p {
         gap: 60px;
         padding-bottom: 30px;
     }
+
     .navigasjon-hamburger a {
         text-decoration: none;
         color: #F2E2C4;
@@ -259,16 +280,18 @@ header p {
         text-align: center;
     }
     
-
     header p {
         display: none;
     }
+
     .navigasjon {
         display: none;
     }
+
     .sosiale-medier {
         gap: 8px;
     }
+
     .sosiale-medier img {
         width: 32px;
     }
@@ -393,103 +416,122 @@ header p {
     .hero {
         height: 500px;
     }
+
     .hero h1 {
         font-size: 200px;
     }
+
     .hero .Kreativ {
         top: 18%;
     }
+
     .hero .Portefølje {
         bottom: 20%;
     }
+
     .hero img {
         width: 40px;
     }
+
     .hero .stjerne-container {
         width: 120px;
         top: 20%;
         left: 22%;
         align-items: center;
     }
+
     .hero .stjerne-container p {
         font-size: 18px;
         top: 47%;
     }
+
     .hero .kirsebær {
         left: 20%;
         top: 10%;
     }
+
     .hero .hjerte {
         right: 20%;
         top: 25%;
     }
+
     .hero .hundepote {
         bottom: 25%;
         left: 15%;
     }
+
     .hero .rose {
         right: 15%;
         bottom: 15%;
     }
+
     .hero .stjerne-icon {
         right: 40%;
     }
+
     .hero .strand {
         display: none;
     }
+
     .hero .youtube {
         left: 40%;
         bottom: 7%;
     }
-
 }
 
 /* MOBIL */
 @media (max-width: 430px) {
     .hero {
         height: 400px;
-}
+    }
+
     .hero h1 {
         font-size: 125px;
-}
+    }
+
     .hero .Kreativ {
         top: 22%;
-}
+    }
+
     .hero .Portefølje {
         bottom: 25%;
-}
+    }
 
     .hero .stjerne-container {
         width: 80px;
         top: 25%;
         left: 10%;
         align-items: center;
-}
+    }
+
     .hero .stjerne-container p {
         font-size: 16px;
         top: 43%;
-}
+    }
 
     .hero .kirsebær {
-    top: 10%;
-    left: 12%;
-}
+        top: 10%;
+        left: 12%;
+    }
+
     .hero .rose {
-    bottom: 5%;
-    right: 15%;
-}
+        bottom: 5%;
+        right: 15%;
+    }
 
     .hero .hundepote {
-    bottom: 20%;
-    left: 15%;
-}
+        bottom: 20%;
+        left: 15%;
+    }
+
     .hero .hjerte {
         top: 16%;
         right: 10%
-}
+    }
+
     .hero .stjerne-icon {
         right: 40%;
-}
+    }
 }
 
 /* OM MEG SEKSJON, INTRODUKSJON */
@@ -577,11 +619,13 @@ header p {
         flex-direction: column;
         padding-top: 30px;
     }
+
     .Introduksjon .intro-laura h2 {
         font-size: 100px;
         text-align: center;
         margin-top: 10px;
     }
+
     .Introduksjon p {
         justify-content: center;
         font-size: 18px;
@@ -589,12 +633,14 @@ header p {
         text-align: center;
         margin-right: 0;
     }
+
     .intro-laura {
         margin: 20px;
         gap: 20px;
         align-items: center;
         text-align: center;
     }
+
     .Portrett {
         width: 70%;
         max-width: 800px;
@@ -608,9 +654,11 @@ header p {
         align-items: center;
         padding-top: 0;
     }
+
     .beige-hjerte {
         display: none;
     }
+
     .linje-1, .linje-2 {
         align-self: center;
         width: 200px;
@@ -625,11 +673,13 @@ header p {
         flex-direction: column;
         padding-top: 30px;
     }
+
     .Introduksjon .intro-laura h2 {
         font-size: 70px;
         text-align: center;
         margin-top: 10px;
     }
+
     .Introduksjon p {
         justify-content: center;
         font-size: 16px;
@@ -637,12 +687,14 @@ header p {
         text-align: center;
         margin-right: 0;
     }
+
     .intro-laura {
         margin: 20px;
         gap: 20px;
         align-items: center;
         text-align: center;
     }
+
     .Portrett {
         width: 70%;
         max-width: 400px;
@@ -656,9 +708,11 @@ header p {
         align-items: center;
         padding-top: 0;
     }
+
     .beige-hjerte {
         display: none;
     }
+
     .linje-1, .linje-2 {
         align-self: center;
         width: 200px;
@@ -671,18 +725,21 @@ header p {
 .Prosjekt-1 {
     background-color: #734230;
 }
+
 .Prosjekt-1 h2 {
     color: #F2E2C4;
     margin-top: 50px;
     line-height: 170px;
     
 }
+
 .Prosjekt-1 h5 {
     font-family: "Martel", serif;
     font-weight: 400;
     font-style: normal;
     color: #ffffff;
 }
+
 .Prosjekt-1 p {
     color: #ffffff;
     padding: 50px;
@@ -729,14 +786,16 @@ header p {
     text-align: left;
 }
 
-.Prosjekt-1 .tilbake p {
+.Prosjekt-1 .tilbake a {
     padding: 10px;
     width: 15%;
-    font-size: 20px;
+    font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
     background-color: #734230;
     color: #ffffff;
+    text-decoration: none;
+    text-align: center;
 }
 
 .Prosjekt-1 .tilbake {
@@ -752,26 +811,48 @@ header p {
         margin-top: 80px;
         line-height: 10px;
     }
+
     .Prosjekt-1 p {
         font-size: 18px;
         width: 500px;
         padding: 10px;
         margin-top: 60px;
     }
+
     .prosjektbeskrivelse-1 {
         display: flex;
         flex-direction: column;
     }
+
     .introduksjons-bilde {
         width: 600px;
         height: 400px;
         margin-bottom: 0;
     }
+
     .prosjektbeskrivelse-1 p {
         font-size: 16px;
         text-align: center;
         width: 600px;
         margin-bottom: 10px;
+    }
+
+    .Prosjekt-1 .tilbake {
+        padding: 5%;
+    }
+}
+
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    .Prosjekt-1 .tilbake a {
+        width: 38%;
+    }
+
+    .Prosjekt-1 .tilbake {
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }
 
@@ -783,6 +864,7 @@ header p {
         margin-top: 80px;
         line-height: 10px;
     }
+
     .Prosjekt-1 p {
         font-size: 18px;
         width: 350px;
@@ -790,20 +872,35 @@ header p {
         margin-top: 60px;
         margin-bottom: 20px;
     }
+
     .prosjektbeskrivelse-1 {
         display: flex;
         flex-direction: column;
     }
+
     .introduksjons-bilde {
         width: 350px;
         height: 300px;
         margin-bottom: 0;
     }
+
     .prosjektbeskrivelse-1 p {
         font-size: 16px;
         text-align: center;
         width: 350px;
         margin-bottom: 10px;
+    }
+
+    .Prosjekt-1 .tilbake a {
+        width: 60%;
+        font-size: 20px;
+    }
+
+    .Prosjekt-1 .tilbake {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10%;
     }
 }
 
@@ -878,14 +975,16 @@ header p {
     text-align: center;
 }
 
-.Prosjekt-2 .tilbake p {
+.Prosjekt-2 .tilbake a {
     padding: 10px;
     width: 15%;
-    font-size: 20px;
+    font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
     background-color: #033859;
     color: #ffffff;
+    text-decoration: none;
+    text-align: center;
 }
 
 .Prosjekt-2 .tilbake {
@@ -901,25 +1000,47 @@ header p {
         margin-top: 80px;
         margin-bottom: 40px;
     }
+
     .Prosjekt-2 p {
         font-size: 16px;
         width: 450px;
         padding: 10px;
     }
+
     .bilde-sekvens {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
         margin-top: 20px;
     }
+
     .bilde-sekvens img {
         width: 230px;
         margin: 10px;
     }
+
     .prosjektbeskrivelse-2 p {
         width: 700px;
     }
+
+    .Prosjekt-2 .tilbake {
+        padding: 5%;
+    }
     
+}
+
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    .Prosjekt-2 .tilbake a {
+        width: 38%;
+    }
+
+    .Prosjekt-2 .tilbake {
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 /* MOBIL */
@@ -930,23 +1051,39 @@ header p {
         margin-top: 80px;
         margin-bottom: 40px;
     }
+
     .Prosjekt-2 p {
         font-size: 16px;
         width: 350px;
         padding: 10px;
     }
+
     .bilde-sekvens {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
         margin-top: 20px;
     }
+
     .bilde-sekvens img {
         width: 350px;
         margin: 10px;
     }
+
     .prosjektbeskrivelse-2 p {
         width: 350px;
+    }
+
+    .Prosjekt-2 .tilbake a {
+    width: 60%;
+    font-size: 20px;
+    }
+
+    .Prosjekt-2 .tilbake {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10%;
     }
 }
 
@@ -955,17 +1092,20 @@ header p {
 .Prosjekt-3 {
     background-color: #F28157;
 }
+
 .Prosjekt-3 h2 {
     color: #F2E2C4;
     margin-top: 50px;
     line-height: 170px;
 }
+
 .Prosjekt-3 h5 {
     font-family: "Martel", serif;
     font-weight: 400;
     font-style: normal;
     color: #ffffff;
 }
+
 .Prosjekt-3 p {
     color: #ffffff;
     padding: 50px;
@@ -1011,14 +1151,16 @@ header p {
     text-align: left;
 }
 
-.Prosjekt-3 .tilbake p {
+.Prosjekt-3 .tilbake a {
     padding: 10px;
     width: 15%;
-    font-size: 20px;
+    font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
     background-color: #734230;
     color: #ffffff;
+    text-decoration: none;
+    text-align: center;
 }
 
 .Prosjekt-3 .tilbake {
@@ -1033,26 +1175,48 @@ header p {
         margin-top: 80px;
         line-height: 10px;
     }
+
     .Prosjekt-3 p {
         font-size: 18px;
         width: 500px;
         padding: 10px;
         margin-top: 60px;
     }
+
     .prosjektbeskrivelse-3 {
         display: flex;
         flex-direction: column;
     }
+
     .personlig-brukermanual {
         width: 600px;
         height: 400px;
         margin-bottom: 0;
     }
+
     .prosjektbeskrivelse-3 p {
         font-size: 16px;
         text-align: center;
         width: 600px;
         margin-bottom: 10px;
+    }
+
+    .Prosjekt-3 .tilbake {
+        padding: 5%;
+    }
+}
+
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    .Prosjekt-3 .tilbake a {
+        width: 38%;
+    }
+
+    .Prosjekt-3 .tilbake {
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }
 
@@ -1063,47 +1227,44 @@ header p {
         margin-top: 80px;
         line-height: 10px;
     }
+
     .Prosjekt-3 p {
         font-size: 18px;
         width: 350px;
         padding: 10px;
         margin-top: 60px;
     }
+
     .prosjektbeskrivelse-3 {
         display: flex;
         flex-direction: column;
     }
+
     .personlig-brukermanual {
         width: 350px;
         height: 300px;
         margin-bottom: 0;
     }
+
     .prosjektbeskrivelse-3 p {
         font-size: 16px;
         text-align: center;
         width: 350px;
         margin-bottom: 10px;
     }
-}
 
-/* INNHOLD SEKSJON 
+    .Prosjekt-3 .tilbake a {
+    width: 60%;
+    font-size: 20px;
+    }
 
-.Innhold {
-    font-family: "Just Another Hand", cursive;
-    background-color: #F2E2C4;
+    .Prosjekt-3 .tilbake {
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 10%;
+    }
 }
-.Innhold h2 {
-    color: #734230;
-    text-align: center;
-    margin-top: 50px;
-}
-.Innhold h3 {
-    color: #734230;
-}*/
-
 
 /* FERDIGHETER SEKSJON */
 
@@ -1112,6 +1273,7 @@ header p {
     width: auto;
     height: auto;
 }
+
 .Ferdigheter h2 {
     color: #F2E2C4;
     margin-right: 50px;
@@ -1142,6 +1304,7 @@ header p {
     color: #734230;
     padding: 30px;
 }
+
 .Ferdigheter li p {
     line-height: 5px;
     font-size: 18px;
@@ -1162,15 +1325,16 @@ header p {
     margin-bottom: 0px;
 }
 
-.Ferdigheter .tilbake p {
+.Ferdigheter .tilbake a {
     padding: 10px;
     width: 15%;
-    font-size: 20px;
+    font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
     background-color: #734230;
     color: #ffffff;
     text-align: center;
+    text-decoration: none;
 }
 
 .Ferdigheter .tilbake {
@@ -1185,13 +1349,16 @@ header p {
         text-align: center;
         margin-right: 0;
     }
+
     .ferdigheter-overskrift {
         display: flex;
         flex-direction: column;
     }
+
     .ferdigheter-overskrift p {
         display: none;
     }
+
     .Ferdigheter ul {
         display: flex;
         flex-direction: row;
@@ -1200,14 +1367,34 @@ header p {
         justify-content: space-evenly;
     
     }
+
     .Ferdigheter li p {
         font-size: 16px;
         max-width: 160px;
         line-height: 30px;
         flex-wrap: wrap;
     }
+
     .Ferdigheter li {
         padding: 20px
+    }
+
+    .Ferdigheter .tilbake {
+        padding: 5%;
+    }
+}
+
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    .Ferdigheter .tilbake a {
+        width: 38%;
+    }
+
+    .Ferdigheter .tilbake {
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }
 
@@ -1218,13 +1405,16 @@ header p {
         text-align: center;
         margin-right: 0;
     }
+
     .ferdigheter-overskrift {
         display: flex;
         flex-direction: column;
     }
+
     .ferdigheter-overskrift p {
         display: none;
     }
+
     .Ferdigheter ul {
         display: flex;
         flex-direction: row;
@@ -1233,53 +1423,50 @@ header p {
         justify-content: space-evenly;
     
     }
+
     .Ferdigheter li p {
         font-size: 16px;
         max-width: 160px;
         line-height: 30px;
         flex-wrap: wrap;
     }
+
     .Ferdigheter li {
         padding: 20px
     }
+
+    .Ferdigheter .tilbake a {
+    width: 60%;
+    font-size: 20px;
+    }
+
+    .Ferdigheter .tilbake {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10%;
+    }
 }
 
-
-/* PROSJEKTER SEKSJON */
-
-/*.Prosjekter {
-    background-color: #F28157;
-}
-.Prosjekter h2 {
-    color: #F2E2C4;
-}
-.Prosjekter h3 {
-    color: #F2E2C4;
-}
-.Prosjekter h4 {
-    color: #734230;
-}
-.project.container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 30px;
-}*/
 
 /* KOMPETANSE SEKSJON */
 
 .Kompetanse {
     background-color: #033859;
 }
+
 .Kompetanse h2 {
     color: #F28157;
     margin-left: 50px;
     padding-top: 50px;
 }
+
 .Kompetanse p {
     font-size: 22px;
     color: #033859;
     padding: 7px;
 }
+
 .kompetanse-container {
     display: flex;
     flex-direction: row;
@@ -1299,15 +1486,17 @@ header p {
     box-sizing: border-box;
     margin: 50px;
 }
-.Kompetanse .tilbake p {
+
+.Kompetanse .tilbake a {
     padding: 10px;
     width: 15%;
-    font-size: 20px;
+    font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
     background-color: #033859;
     color: #ffffff;
     text-align: center;
+    text-decoration: none;
 }
 
 .Kompetanse .tilbake {
@@ -1323,18 +1512,39 @@ header p {
         margin-left: 0;
         padding-top: 30px;
     }
+
     .Kompetanse p {
         font-size: 18px;
     }
+
     .kompetanse-container {
         display: flex;
         flex-direction: column;
         align-items: center;
         padding: 20px;
     }
+
     .Kompetanse-produktkort {
         width: 400px;
         margin: 20px;
+    }
+
+    .Kompetanse .tilbake {
+        padding: 5%;
+    }
+}
+
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    .Kompetanse .tilbake a {
+        width: 38%;
+    }
+
+    .Kompetanse .tilbake {
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
     }
 }
 
@@ -1346,18 +1556,33 @@ header p {
         margin-left: 0;
         padding-top: 30px;
     }
+
     .Kompetanse p {
         font-size: 18px;
     }
+
     .kompetanse-container {
         display: flex;
         flex-direction: column;
         align-items: center;
         padding: 20px;
     }
+
     .Kompetanse-produktkort {
         width: 300px;
         margin: 20px;
+    }
+
+    .Kompetanse .tilbake a {
+    width: 60%;
+    font-size: 20px;
+    }
+
+    .Kompetanse .tilbake {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10%;
     }
 }
 
@@ -1432,15 +1657,16 @@ header p {
     line-height: 1.6;
 }
 
-.Arbeidserfaring .tilbake p {
+.Arbeidserfaring .tilbake a {
     padding: 10px;
     width: 15%;
-    font-size: 20px;
+    font-size: 24px;
     border: #F28157 solid 2px;
     border-radius: 20px;
     background-color: #033859;
     color: #ffffff;
     text-align: center;
+    text-decoration: none;
 }
 
 .Arbeidserfaring .tilbake {
@@ -1450,67 +1676,99 @@ header p {
 
 /* NETTBRETT */
 @media (max-width: 1024px){
-.Arbeidserfaring h2 {
-    font-size: 100px;
-    text-align: center;
-    margin-left: 0;
-}
-.posten-1, 
-.posten-2, 
-.posten-3, 
-.posten-4 {
-    display: flex;
-    flex-direction: column;
-    width: 500px;
-    text-align: center;
-    font-size: 16px;
-}
-.arbeidserfaring-produktkort-1, 
-.arbeidserfaring-produktkort-2, 
-.arbeidserfaring-produktkort-3, 
-.arbeidserfaring-produktkort-4 {
-    width: 500px;
+    .Arbeidserfaring h2 {
+        font-size: 100px;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .posten-1, 
+    .posten-2, 
+    .posten-3, 
+    .posten-4 {
+        display: flex;
+        flex-direction: column;
+        width: 500px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .arbeidserfaring-produktkort-1, 
+    .arbeidserfaring-produktkort-2, 
+    .arbeidserfaring-produktkort-3, 
+    .arbeidserfaring-produktkort-4 {
+        width: 500px;
+    }
+
+    .arbeidserfaring-produktkort-1 p, 
+    .arbeidserfaring-produktkort-2 p, 
+    .arbeidserfaring-produktkort-3 p, 
+    .arbeidserfaring-produktkort-4 p {
+        font-size: 18px;
+    }
+
+    .Arbeidserfaring .tilbake {
+        padding: 5%;
+    }
+
 }
 
-.arbeidserfaring-produktkort-1 p, 
-.arbeidserfaring-produktkort-2 p, 
-.arbeidserfaring-produktkort-3 p, 
-.arbeidserfaring-produktkort-4 p {
-    font-size: 18px;
-}
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    .Arbeidserfaring .tilbake a {
+        width: 38%;
+    }
 
+    .Arbeidserfaring .tilbake {
+        padding: 5%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 /* MOBIL */
 @media (max-width: 430px){
-.Arbeidserfaring h2 {
-    font-size: 100px;
-    text-align: center;
-    margin-left: 0;
-}
-.posten-1, 
-.posten-2, 
-.posten-3, 
-.posten-4 {
-    display: flex;
-    flex-direction: column;
-    width: 300px;
-    text-align: center;
-    font-size: 16px;
-}
-.arbeidserfaring-produktkort-1, 
-.arbeidserfaring-produktkort-2, 
-.arbeidserfaring-produktkort-3, 
-.arbeidserfaring-produktkort-4 {
-    width: 300px;
-}
+    .Arbeidserfaring h2 {
+        font-size: 100px;
+        text-align: center;
+        margin-left: 0;
+    }
+    .posten-1, 
+    .posten-2, 
+    .posten-3, 
+    .posten-4 {
+        display: flex;
+        flex-direction: column;
+        width: 300px;
+        text-align: center;
+        font-size: 16px;
+    }
+    .arbeidserfaring-produktkort-1, 
+    .arbeidserfaring-produktkort-2, 
+    .arbeidserfaring-produktkort-3, 
+    .arbeidserfaring-produktkort-4 {
+        width: 300px;
+    }
 
-.arbeidserfaring-produktkort-1 p, 
-.arbeidserfaring-produktkort-2 p, 
-.arbeidserfaring-produktkort-3 p, 
-.arbeidserfaring-produktkort-4 p {
-    font-size: 18px;
-}
+    .arbeidserfaring-produktkort-1 p, 
+    .arbeidserfaring-produktkort-2 p, 
+    .arbeidserfaring-produktkort-3 p, 
+    .arbeidserfaring-produktkort-4 p {
+        font-size: 18px;
+    }
+
+    .Arbeidserfaring .tilbake a {
+        width: 60%;
+        font-size: 20px;
+    }
+
+    .Arbeidserfaring .tilbake {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10%;
+    }
 
 }
 
@@ -1519,6 +1777,7 @@ header p {
 footer {
     background-color: #F28157;
 }
+
 footer h2 {
     color: #F2E2C4;
     text-align: center;
@@ -1534,7 +1793,6 @@ footer p {
     padding-bottom: 20px;
     margin: 0 auto;
 }
-
 
 form {
     display: flex;
@@ -1596,20 +1854,24 @@ button {
     margin-bottom: 40px;
 }
 
-footer .tilbake p {
+footer .tilbake a {
     padding: 10px;
-    width: 15%;
-    font-size: 20px;
+    width: 16%;
+    font-size: 24px;
     border: #734230 solid 3px;
     border-radius: 20px;
     background-color: #F2E2C4;
     color: #734230;
-    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
 }
 
 footer .tilbake {
     width: 100%;
     padding: 2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* Nettbrett */
@@ -1643,8 +1905,27 @@ footer .tilbake {
         width: 120px;
         height: 60px;
     }
-    
+
+    footer .tilbake a {
+        width: 25%;
+    }
+
+    footer .tilbake {
+        padding: 10%;
+    }
 }
+
+/* MINDRE NETTBRETT */
+@media (max-width: 768px) {
+    footer .tilbake a {
+        width: 38%;
+    }
+
+    footer .tilbake {
+        padding: 10%;
+    }
+}
+
 
 /* Mobil */
 @media (max-width: 430px) {
@@ -1681,4 +1962,14 @@ footer .tilbake {
         width: 120px;
         height: 60px;
     }
+
+    footer .tilbake a {
+        width: 80%;
+        font-size: 20px;
+    }
+
+    footer .tilbake {
+        padding: 20%;
+    }
+
 }
