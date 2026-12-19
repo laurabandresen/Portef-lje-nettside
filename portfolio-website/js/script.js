@@ -42,12 +42,12 @@ document.addEventListener('DOMContentLoaded', function(){
     //Henter elementene fra HTML
     const img = document.getElementById('brun-hamburger');
     const button = document.getElementById('lukke-meny');
-    const hamburgerMeny = document.getElementById('hamburger-container')
+    const hamburgerMeny = document.getElementById('hamburger-container');
     
     //Viser hamburger meny
     function åpneHamburger(){
         hamburgerMeny.classList.add('show')
-    }
+    };
 
     //Fjerner hamburger meny
     function lukkHamburger (){
@@ -65,4 +65,4 @@ document.addEventListener('DOMContentLoaded', function(){
     navigasjon.forEach(a => {
         a.addEventListener('click', lukkHamburger);
         });
-    })
+    });
