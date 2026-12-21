@@ -2,6 +2,7 @@
     beige: #F2E2C4
     oransje: #F28157
     brun: #734230
+    rød: #82250D
     blå: #033859
     hvit: #FFFFFF
     Font - overskrifter: Just another hand, cursive
@@ -309,7 +310,7 @@ header p {
 .hero h1 {
     font-size: 250px;
     text-align: center;
-    color: #F28157;
+    color: #82250D;
 }
 
 .hero .Kreativ {
@@ -396,7 +397,7 @@ header p {
     left: 50%;
     transform: translate(-50%, -50%);
     font-family: "Just Another Hand", cursive;
-    color: #ffffff;
+    color: #F2E2C4;
     line-height: 0.9;
     text-align: center;
     margin: 0;
@@ -537,7 +538,7 @@ header p {
 /* OM MEG SEKSJON, INTRODUKSJON */
 
 .Introduksjon {
-    background-color: #F28157; 
+    background-color: #82250D; 
     height: auto;
     display: flex;
     flex-direction: row;
@@ -559,7 +560,7 @@ header p {
     font-family: "Martel", serif;
     font-weight: 400;
     font-style: normal;
-    color: #ffffff;
+    color: #F2E2C4;
     font-size: 18px;
     justify-content: flex-start;
     max-width: 750px;
@@ -723,11 +724,11 @@ header p {
 /* PROSJEKT 1 */
 
 .Prosjekt-1 {
-    background-color: #734230;
+    background-color: #F2E2C4;
 }
 
 .Prosjekt-1 h2 {
-    color: #F2E2C4;
+    color: #734230;
     margin-top: 50px;
     line-height: 170px;
     
@@ -737,11 +738,11 @@ header p {
     font-family: "Martel", serif;
     font-weight: 400;
     font-style: normal;
-    color: #ffffff;
+    color: #734230;
 }
 
 .Prosjekt-1 p {
-    color: #ffffff;
+    color: #734230;
     padding: 50px;
     font-size: 16px;
     text-align: center;
@@ -755,8 +756,9 @@ header p {
 }
 
 .prosjekt-1-overskrift p {
-    background-color: #F28157;
+    background-color:  #F2E2C4;
     border-radius: 20px;
+    border: #033859 solid 2px;
     padding: 10px 30px;
     margin-top: 30px;
     font-size: 18px;
@@ -776,7 +778,7 @@ header p {
     object-fit: cover;
     margin: 20px;
     justify-content: center;
-    border: #F2E2C4 solid 10px;
+    border: #033859 solid 10px;
     border-radius: 20px;
 }
 
@@ -790,10 +792,10 @@ header p {
     padding: 10px;
     width: 15%;
     font-size: 24px;
-    border: #F2E2C4 solid 2px;
+    border: #734230 solid 2px;
     border-radius: 20px;
     background-color: #734230;
-    color: #ffffff;
+    color: #F2E2C4;
     text-decoration: none;
     text-align: center;
 }
@@ -924,7 +926,7 @@ header p {
 }
 
 .Prosjekt-2 p {
-    color: #ffffff;
+    color: #F2E2C4;
     padding: 50px;
     font-size: 18px;
     text-align: center;
@@ -938,7 +940,7 @@ header p {
 }
 
 .prosjekt-2-overskrift p {
-    background-color: #F28157;
+    background-color: #82250D;
     border-radius: 20px;
     padding: 10px 30px;
     margin-top: 30px;
@@ -963,7 +965,7 @@ header p {
 .bilde-sekvens img {
     width: 250px;
     height: auto;
-    border: #F28157 solid 10px;
+    border: #82250D solid 10px;
     border-radius: 20px;
     padding: 0;
     margin: 20px;
@@ -981,8 +983,8 @@ header p {
     font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
-    background-color: #033859;
-    color: #ffffff;
+    background-color: #F2E2C4;
+    color: #033859;
     text-decoration: none;
     text-align: center;
 }
@@ -1090,7 +1092,7 @@ header p {
 /* PROSJEKT 3 */
 
 .Prosjekt-3 {
-    background-color: #F28157;
+    background-color: #82250D;
 }
 
 .Prosjekt-3 h2 {
@@ -1103,11 +1105,11 @@ header p {
     font-family: "Martel", serif;
     font-weight: 400;
     font-style: normal;
-    color: #ffffff;
+    color: #82250D;
 }
 
 .Prosjekt-3 p {
-    color: #ffffff;
+    color: #F2E2C4;
     padding: 50px;
     font-size: 16px;
     text-align: center;
@@ -1121,11 +1123,10 @@ header p {
 }
 
 .prosjekt-3-overskrift p {
-    background-color: #734230;
     border-radius: 20px;
     padding: 10px 30px;
     margin-top: 30px;
-
+    border: #F2E2C4 solid 2px;
 }
 
 .prosjektbeskrivelse-3 {
@@ -1157,8 +1158,8 @@ header p {
     font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
-    background-color: #734230;
-    color: #ffffff;
+    background-color: #F2E2C4;
+    color: #82250D;
     text-decoration: none;
     text-align: center;
 }
@@ -1269,13 +1270,13 @@ header p {
 /* FERDIGHETER SEKSJON */
 
 .Ferdigheter {
-    background-color: #734230;
+    background-color: #F2E2C4;
     width: auto;
     height: auto;
 }
 
 .Ferdigheter h2 {
-    color: #F2E2C4;
+    color: #82250D;
     margin-right: 50px;
     margin-top: 50px;
 }
@@ -1288,7 +1289,7 @@ header p {
 
 .ferdigheter-overskrift p {
     font-family: "Just Another Hand", cursive;
-    color: #F2E2C4;
+    color: #734230;
     font-size: 50px;
     margin-top: 100px;
     margin-left: 50px;
@@ -1297,11 +1298,10 @@ header p {
 
 .Ferdigheter li {
     font-family: "Just Another Hand", cursive;
-    background-color: #F2E2C4;
-    border:#F28157 solid 3px;
+    border: #82250D solid 5px;
     border-radius: 20px;
     text-align: center;
-    color: #734230;
+    color: #033859;
     padding: 30px;
 }
 
@@ -1311,7 +1311,7 @@ header p {
 }
 
 .Ferdigheter ul {
-    color: #734230;
+    color: #F2E2C4;
     list-style: none;
     line-height: 15px;
     display: flex;
@@ -1331,8 +1331,8 @@ header p {
     font-size: 24px;
     border: #F2E2C4 solid 2px;
     border-radius: 20px;
-    background-color: #734230;
-    color: #ffffff;
+    background-color: #82250D;
+    color: #F2E2C4;
     text-align: center;
     text-decoration: none;
 }
@@ -1456,14 +1456,14 @@ header p {
 }
 
 .Kompetanse h2 {
-    color: #F28157;
+    color: #F2E2C4;
     margin-left: 50px;
     padding-top: 50px;
 }
 
 .Kompetanse p {
     font-size: 22px;
-    color: #033859;
+    color: #F2E2C4;
     padding: 7px;
 }
 
@@ -1474,9 +1474,9 @@ header p {
 }
 
 .Kompetanse-produktkort {
-    border: #033859 solid 1px;
+    border: #82250D solid 5px;
     border-radius: 20px;
-    background-color: #F2E2C4;
+    background-color: #82250D;
     padding: 20px;
     width: 300px;
     height: auto;
@@ -1491,10 +1491,9 @@ header p {
     padding: 10px;
     width: 15%;
     font-size: 24px;
-    border: #F2E2C4 solid 2px;
     border-radius: 20px;
-    background-color: #033859;
-    color: #ffffff;
+    background-color: #82250D;
+    color: #F2E2C4;
     text-align: center;
     text-decoration: none;
 }
@@ -1593,7 +1592,7 @@ header p {
 }
 
 .Arbeidserfaring h2 {
-    color: #F28157;
+    color: #82250D;
     margin-left: 50px;
     margin-top: 50px;
 }
@@ -1602,7 +1601,7 @@ header p {
 .arbeidserfaring-produktkort-2 p, 
 .arbeidserfaring-produktkort-3 p, 
 .arbeidserfaring-produktkort-4 p {
-    color: #ffffff;
+    color: #F2E2C4;
     font-size: 22px;
 }
 
@@ -1618,9 +1617,8 @@ header p {
 .arbeidserfaring-produktkort-2, 
 .arbeidserfaring-produktkort-3, 
 .arbeidserfaring-produktkort-4 {
-    border: #ffffff solid 1px;
     border-radius: 20px;
-    background-color: #033859;
+    background-color: #82250D;
     padding: 40px;
     width: 400px;
     height: auto;
@@ -1628,7 +1626,6 @@ header p {
     flex-direction: column;
     text-align: center;
     box-sizing: border-box;
-    border: #F28157 5px double;
     justify-content: center;
 }
 
@@ -1651,7 +1648,7 @@ header p {
 }
 
 .arbeidsbeskrivelse {
-    color: #033859;
+    color: #734230;
     font-size: 18px;
     max-width: 600px;
     line-height: 1.6;
@@ -1661,10 +1658,10 @@ header p {
     padding: 10px;
     width: 15%;
     font-size: 24px;
-    border: #F28157 solid 2px;
+    border: #F2E2C4 solid 2px;
     border-radius: 20px;
-    background-color: #033859;
-    color: #ffffff;
+    background-color: #82250D;
+    color: #F2E2C4;
     text-align: center;
     text-decoration: none;
 }
@@ -1775,7 +1772,7 @@ header p {
 /* KONTAKT/FOOTER */
 
 footer {
-    background-color: #F28157;
+    background-color: #82250D;
 }
 
 footer h2 {
@@ -1786,7 +1783,7 @@ footer h2 {
 
 footer p {
     font-size: 18px;
-    color: #ffffff;
+    color: #F2E2C4;
     max-width: 700px;
     font-size: 18px;
     text-align: center;
@@ -1817,7 +1814,7 @@ form input, form textarea {
     width: 500px;   
     border-radius: 15px;
     border-style: none;
-    border:#734230 solid 3px;
+    border:#734230 solid 5px;
     margin: 10px
 }
 
@@ -1842,13 +1839,13 @@ form textarea {
 }
 
 button {
-    background-color: #734230;
-    border: #F2E2C4 solid 3px;
+    background-color: #F2E2C4;
+    border: #734230 solid 5px;
     border-radius: 15px;
     height: 65px;
     width: 150px;
     margin-top: 50px;
-    color: #F2E2C4;
+    color: #734230;
     font-family: "Martel";
     font-size: 22px;
     margin-bottom: 40px;
@@ -1858,10 +1855,10 @@ footer .tilbake a {
     padding: 10px;
     width: 16%;
     font-size: 24px;
-    border: #734230 solid 3px;
     border-radius: 20px;
-    background-color: #F2E2C4;
-    color: #734230;
+    border: #F2E2C4 solid 5px;
+    background-color: #734230;
+    color: #F2E2C4;
     text-decoration: none;
     text-align: center;
 }

@@ -13,9 +13,9 @@ document.addEventListener('DOMContentLoaded', function(){
     //Forhindrer standardinnsending av skjemaet
     event.preventDefault();
     
-    const navn = document.getElementById('navn').value trim();
-    const ePost = document.getElementById('e-post').value trim();
-    const melding = document.getElementById('melding').value trim();
+    const navn = document.getElementById('navn').value.trim();
+    const ePost = document.getElementById('e-post').value.trim();
+    const melding = document.getElementById('melding').value.trim();
     
     
     //Kontrollerer at alle feltene er fylt ut
